@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Majid</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    color:#ffffff;
+    background-color:rgb(7, 7, 63);
+}
+
+.main-header {
+    background-color:rgb(7, 7, 63);
+    color:#ffffff;
+    text-shadow: 2px 2px 4px rgb(7, 7, 63);
+    font-size: 20px;
+    padding: 30px 30px;
+    box-shadow: 0 2px 10px white;
+    font-family: "Russo One", sans-serif;
+}
+
+.main-header h2 {
+    font-size: 2em;
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.main-header p {
+    font-size: 1.2em;
+    font-weight: 400;
+    text-align: center;
+}
+
+.main-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+   width: 200px;
+    background: white;
+    padding: 250px 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+ul {
+    list-style: none;
+    padding: 5px;
+    transform: translateY(-225px);
+}
+
+.sidebar a {
+    text-decoration: none;
+    color:blue;
+    padding: 8px 10px;
+    display: block;
+    border-radius: 6px;
+    transform: translateY(-10px);
+}
+
+.content h2 {
+    margin-bottom: 10px;
+    transform: translateY(25px);
+    padding: 10px;
+}
+
+.content p {
+    transform:translateY(10px) ;
+    padding: 10px;
+    line-height: 1.6;
+}
+.tuffy-regular {
+  font-family: "Tuffy", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+    </style>
+
+</head>
+<body>
+    <header class="main-header">
+        <h2>Sistem Informasi Sekolah</h2>
+        <p>Manajemen Data Sederhana</p>
+
+    </header>
+    <div class="main-layout">
+        <aside class="sidebar">
+            <ul>
+                <li><a href="Dashboard.html">Dashboard</a></li>
+                <li><a href="http://">Data Siswa</a></li>
+                <li><a href="http://">Data Guru</a></li>
+                <li><a href="http://">Jadwal</a></li>
+                <li><a href="http://">Pengumuman</a></li>
+            </ul>
+        </aside>
+        <main class="content">
+            <section id="content-head">
+                <h2>Tentang Sistem</h2>
+                <p>Website ini dibuat untuk menampilkan contoh Sistem Informasi Sekolah sederhana. <br>
+                Di dalamnya terdapat menu dashboard, data siswa, data guru, jadwal, dan pengumuman.
+                </p>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
